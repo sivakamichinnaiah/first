@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        <style>
+            div{
+                width: 200px;
+                height: 20px;
+                background-color: lightcoral;
+                margin-left: 600px;
+                margin-top: 300px;
+                padding: 20px;
+                border: 5px solid black;
+                border-radius: 40px;
+                display: flex;
+                justify-content: space-around;
+                align-items: center;
+            }
+            a{
+                width: 30px;
+                height: 30px;
+                background-color: pink;
+                color: #FA699E;
+                border: 3px solid #D552A3;
+                border-radius: 50%;
+                text-decoration: none;
+                transition: 0.5s;
+            }
+            span{
+                width: 30px;
+                height: 30px;
+                background-color: #73A5CA;
+                color: black;
+                visibility: hidden;
+                opacity: 0;
+                transition: 0.5s;
+                font-size: 15px;
+                border: 1px solid black;
+                padding: 5px;
+                border-radius: 10px;
+            }
+            i{
+                padding: 5px;
+            }
+            a:hover{
+                background-color: #73A5CA;
+                cursor: pointer;
+                width: 40px;
+                height: 40px;
+                color: #fff;
+                font-size: 20px;
+            }
+           a:hover span{
+            visibility: visible;
+            opacity: 1;
+           }
+
+        </style>
+</head>
+<body>
+    <div>
+        <a href=""><i class="fa-solid fa-house"></i><span>Home</span></a>
+        <a href=""><i class="fa-brands fa-google"></i><span>Google</span></a>
+        <a href=""><i class="fa-brands fa-youtube"></i><span>Youtube</span></a>
+        <a href=""><i class="fa-brands fa-linkedin"></i><span>Linkedin</span></a>
+    </div>
+</body>
+</html>
