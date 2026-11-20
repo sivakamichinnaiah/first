@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        div{
+            width: 200px;
+            height: 50px;
+            background-color: black;
+            color: white;
+            font-size: 25px;
+            margin-left: 550px;
+            margin-top: 300px;
+            padding-top: 20px;
+            text-align: left;
+            border: 5px solid violet;
+            border-radius: 50px;
+            transition: 0.5s;
+        }
+        span{
+            display: inline-block;
+            transition: 0.5s ease-in-out;
+        }
+        i{
+            color: black;
+            width: 20px;
+            height: 30px;
+            background-color: violet;
+            border: 2px solid white;
+            border-radius: 50%;
+            margin-left: 40px;
+            transition: 0.5s ease-in-out;
+        }
+        div:hover i{
+            transform: translateX(100px);
+        }
+        div:hover span{
+            transform: translateX(-40px);
+        }
+
+    </style>
+</head>
+<body>
+    <div>
+        <i class="fa-solid fa-arrow-right"></i>
+        <span>
+        Hover me
+        </span>
+    </div>
+</body>
+</html>
