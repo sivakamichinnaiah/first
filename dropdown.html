@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="dropdownstyle.css">
+
+
+</head>
+
+<body>
+
+    <div class="hero">
+        <nav>
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/017/764/201/small/bird-freedom-fly-animal-line-art-linear-simple-abstract-minimalist-circle-border-logo-design-vector.jpg"
+                class="logo">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Features</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">contact</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+            <img src="https://static.vecteezy.com/system/resources/previews/046/010/545/non_2x/user-icon-simple-design-free-vector.jpg"
+                class="userlogo" onclick="togglemenu()">
+        
+        <div class="sub-menu-wrap" id="submenu">
+            <div class="sub-menu">
+                <div class="user-info">
+                    <img
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSqLOxRW9wIvJfJHNtxsSBRGG7drOdLd5NwKKAbnii5FA&s=10">
+                    <h2>hi</h2>
+                </div>
+                    <hr>
+
+                    <a href="#" class="sub-menu-link">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRasG5d4w5MtR6VvUQsRbYYfn1F8OaLpKH6THR4hdwLw&s=10">
+                        <p>logo</p>
+                        <span>></span>
+                    </a>
+
+                    <a href="#" class="sub-menu-link">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRasG5d4w5MtR6VvUQsRbYYfn1F8OaLpKH6THR4hdwLw&s=10">
+                        <p>profile</p>
+                        <span>></span>
+                    </a>
+
+                    <a href="#" class="sub-menu-link">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRasG5d4w5MtR6VvUQsRbYYfn1F8OaLpKH6THR4hdwLw&s=10">
+                        <p>contact</p>
+                        <span>></span>
+                    </a>
+
+                
+            </div>
+
+        </div>
+
+       </nav>
+    </div>
+
+    <script>
+        let subMenu = document.getElementById("submenu");
+        function togglemenu(){
+            subMenu.classList.toggle("open-menu");
+        }
+    </script>
+</body>
+
+</html>
