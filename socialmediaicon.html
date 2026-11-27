@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Social Media Icon</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+        integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+        <style>
+            *{
+                margin: 0px;
+                padding: 0px;
+            }
+            .container{
+                position: absolute;
+                left:0;
+                top:0;
+                bottom:0;
+                right:0;
+                margin: auto;
+                height: 100px;
+                width: 100px;
+                background-color: #fff;
+                text-align: center;
+                border-radius: 50%;
+                border: 1px solid gainsboro;
+            }
+            .fa-plus{
+                margin-top: 25px;
+                font-size: 50px;
+                margin-left: 18px;
+                display: block;
+                color: gainsboro;
+                cursor: pointer;
+                transition: 0.7s;
+            }
+            .menu_group{
+                position: absolute;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                right: 0;
+                height: 100px;
+                width: 100px;
+                margin: auto;
+                background-color: #fff;
+                border-radius: 50%;
+                border: 1px solid gainsboro;
+                z-index: -1;
+                transform: scale(0);
+                transition: 0.7s;
+            }
+            .menu_group a{
+                position: absolute;
+                display: inline-block;
+                font-size: 12px;
+            }
+            a:nth-child(1){
+                top: 6px;
+                left: 45px;
+            }
+            a:nth-child(2){
+                top: 24px;
+                left: 77px;
+            }
+            a:nth-child(3){
+                top: 58px;
+                left: 78px;
+            }
+            a:nth-child(4){
+                top: 78px;
+                left: 42px;
+            }
+            a:nth-child(5){
+                top: 58px;
+                left: 8px;
+            }
+            a:nth-child(6){
+                top: 23px;
+                left:12px;
+            }
+            img{
+                height: 10px;
+            }
+        </style>
+</head>
+<body>
+    <div class="container" onclick="expand()">
+        <i class="fa-solid fa-plus" id="plus"></i>
+    </div>
+    <div class="menu_group" id="menu">
+        <a href="#"><img src="https://img.icons8.com/color/1200/google-logo.jpg"></a>
+        <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmLMeCMRrwdD3io9ne_xIIyQ0qwVfyv3NrD8pMhnlamg&s"></a>
+        <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm_EuUhT8hgYa9bVsStY3eqdXuL67iJOtb8IT0_ksRYA&s=10"></a>
+        <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQC7rRv5p0NHqBDRbnfLOfLYY5CWXgtfZTod1D2wX4ZEw&s=10"></a>
+        <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-LErAqHolbq_knY2ypohv4LBlspgH9kmoxMtuG4fcpw&s=10"></a>
+        <a href="#"><img src="https://uxwing.com/wp-content/themes/uxwing/download/brands-and-social-media/gmail-icon.png"></a>
+    </div>
+    <script>
+        var menu = document.getElementById("menu");
+        var plus = document.getElementById("plus");
+        var abc=0;
+        function expand(){
+            if(abc==0){
+                menu.style.transform = "scale(3)";
+                plus.style.transform = "rotate(360deg)";
+                abc = 1;
+            }
+            else{
+                menu.style.transform = "scale(0)";
+                plus.style.transform = "rotate(360deg)";
+                abc = 0;
+            }
+        }
+    </script>
+</body>
+</html>
